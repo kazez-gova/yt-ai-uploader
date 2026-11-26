@@ -1,0 +1,9 @@
+streamlit
+ollama
+faster-whisper
+av<14
+playwright
+opencv-python-headless
+pillow
+duckduckgo-search
+pandas
